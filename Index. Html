@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gaurav Valmiki - AI Specialist Portfolio</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Load Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    <style>
+        /* Custom styles for professional aesthetic */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f9fc;
+            scroll-behavior: smooth;
+        }
+        .section-title {
+            font-size: 2.25rem; /* text-4xl */
+            font-weight: 800; /* font-extrabold */
+            color: #1a202c; /* dark text */
+            margin-bottom: 2rem;
+            position: relative;
+        }
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 50px;
+            height: 4px;
+            background-color: #4f46e5; /* indigo-600 */
+            margin-top: 0.5rem;
+            border-radius: 9999px;
+        }
+        .progress-bar {
+            transition: width 1s ease-in-out;
+        }
+        /* Mobile styling for sections */
+        section {
+            padding-top: 4rem;
+            padding-bottom: 4rem;
+        }
+        /* Style for the uploaded profile photo */
+        .profile-image-container {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            overflow: hidden;
+            border: 4px solid #ffffff;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+        .profile-image-container img {
+            object-fit: cover;
+            width: 100%;
+            height: 100%;
+        }
+    </style>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary-indigo': '#4f46e5',
+                        'secondary-gray': '#e5e7eb',
+                    }
+                }
+            }
+        }
+
+        // JavaScript to handle progress bars (visual effect only)
+        function setProgress(id, percentage) {
+            const bar = document.getElementById(id);
+            if (bar) {
+                bar.style.width = percentage + '%';
+            }
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            // Set initial progress values for the visual effect
+            setProgress('gemini-progress', 95);
+            setProgress('midjourney-progress', 85);
+            setProgress('ai-video-progress', 70);
+            setProgress('cinematic-progress', 95);
+            setProgress('canva-progress', 90);
+            setProgress('algorithm-progress', 90);
+
+            // Initialize Lucide Icons
+            lucide.createIcons();
+        });
+    </script>
+</head>
+<body class="text-gray-800">
+
+    <!-- Header & Navigation -->
+    <header class="sticky top-0 z-50 bg-white shadow-md">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-primary-indigo">Gaurav Valmiki</a>
+            <div class="space-x-4 hidden sm:flex">
+                <a href="#home" class="text-gray-600 hover:text-primary-indigo transition duration-300">Home</a>
+                <a href="#skills" class="text-gray-600 hover:text-primary-indigo transition duration-300">Skills</a>
+                <a href="#portfolio" class="text-gray-600 hover:text-primary-indigo transition duration-300">Portfolio</a>
+                <a href="#vision" class="text-gray-600 hover:text-primary-indigo transition duration-300">Vision</a>
+                <a href="#contact" class="text-gray-600 hover:text-primary-indigo transition duration-300">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- 1. HOME / INTRODUCTION Section -->
+    <section id="home" class="bg-gradient-to-br from-white to-indigo-50 min-h-screen flex items-center justify-center text-center">
+        <div class="max-w-4xl mx-auto px-6 py-12">
+            <div class="flex flex-col items-center">
+                <!-- Profile Photo - FINAL URL -->
+                <div class="profile-image-container mb-6">
+                    <img 
+                        src="https://i.postimg.cc/kGcQtjqm/IMG-20251026-WA0000.jpg" 
+                        alt="Gaurav Valmiki Professional Headshot" 
+                        onerror="this.onerror=null; this.src='https://placehold.co/150x150/6366f1/ffffff?text=GV';" 
+                        class="rounded-full shadow-lg transition duration-500 hover:scale-105"
+                    >
+                </div>
+
+                <h1 class="text-4xl sm:text-6xl font-extrabold text-gray-900 leading-tight mb-3">
+                    Gaurav Valmiki
+                </h1>
+                <p class="text-xl sm:text-2xl font-semibold text-primary-indigo mb-6">
+                    Full-Stack AI Social Media Specialist & AI Graphic Designer
+                </p>
+
+                <p class="text-lg text-gray-600 max-w-2xl mb-10">
+                    I am a BSc Science student with **3 years of self-study** dedicated to mastering **Deep Social Media Algorithms**, AI tools, and Cinematic Video Design. I create **high-return, data-driven content strategies** and engaging visuals to scale brands using AI automation.
+                </p>
+                <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-6">
+                    <a href="#portfolio" class="px-8 py-3 bg-primary-indigo text-white font-semibold rounded-lg shadow-lg hover:bg-indigo-700 transition duration-300 transform hover:scale-105">
+                        View High-Value Portfolio
+                    </a>
+                    <a href="#contact" class="px-8 py-3 bg-white text-primary-indigo border-2 border-primary-indigo font-semibold rounded-lg shadow-lg hover:bg-indigo-100 transition duration-300 transform hover:scale-105">
+                        Contact for Projects
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. SKILLS & EXPERTISE Section -->
+    <section id="skills" class="max-w-7xl mx-auto px-6 sm:px-8 py-16">
+        <h2 class="section-title text-center">Skills & Expertise (100% Breakdown)</h2>
+        <div class="grid md:grid-cols-2 gap-10">
+
+            <!-- AI & Content Creation Tools -->
+            <div class="bg-white p-6 rounded-xl shadow-xl hover:shadow-2xl transition duration-500">
+                <h3 class="text-2xl font-bold mb-4 text-gray-900 flex items-center">
+                    <i data-lucide="brain" class="text-primary-indigo mr-2"></i> AI & Content Strategy Mastery
+                </h3>
+                <p class="text-sm text-gray-500 mb-4">Core proficiency in generative AI for high-impact content and automation.</p>
+
+                <!-- Skill 1: ChatGPT/Gemini -->
+                <div class="mb-5">
+                    <div class="flex justify-between items-center mb-1">
+                        <span class="font-medium">ChatGPT / Gemini (Prompt Engineering)</span>
+                        <span class="font-bold text-primary-indigo">95%</span>
+                    </div>
+                    <div class="w-full bg-secondary-gray rounded-full h-2.5">
+                        <div id="gemini-progress" class="progress-bar bg-primary-indigo h-2.5 rounded-full" style="width: 0;"></div>
+                    </div>
+                </div>
+
+                <!-- Skill 2: Midjourney/DALL-E -->
+                <div class="mb-5">
+                    <div class="flex justify-between items-center mb-1">
+                        <span class="font-medium">Midjourney / DALL-E (Advanced AI Graphic Design)</span>
+                        <span class="font-bold text-primary-indigo">85%</span>
+                    </div>
+                    <div class="w-full bg-secondary-gray rounded-full h-2.5">
+                        <div id="midjourney-progress" class="progress-bar bg-primary-indigo h-2.5 rounded-full" style="width: 0;"></div>
+                    </div>
+                </div>
+
+                <!-- Skill 3: Other AI Video/Audio Tools -->
+                <div class="mb-5">
+                    <div class="flex justify-between items-center mb-1">
+                        <span class="font-medium">AI Video/Audio Automation</span>
+                        <span class="font-bold text-primary-indigo">70%</span>
+                    </div>
+                    <div class="w-full bg-secondary-gray rounded-full h-2.5">
+                        <div id="ai-video-progress" class="progress-bar bg-primary-indigo h-2.5 rounded-full" style="width: 0;"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Editing & Algorithm Knowledge -->
+            <div class="bg-white p-6 rounded-xl shadow-xl hover:shadow-2xl transition duration-500">
+                <h3 class="text-2xl font-bold mb-4 text-gray-900 flex items-center">
+                    <i data-lucide="video" class="text-primary-indigo mr-2"></i> Design, Video & Algorithms
+                </h3>
+                <p class="text-sm text-gray-500 mb-4">Proven expertise in visual communication and platform mechanics.</p>
+
+                <!-- Skill 4: Cinematic Video Editing -->
+                <div class="mb-5">
+                    <div class="flex justify-between items-center mb-1">
+                        <span class="font-medium">Cinematic Short Video Editing (CapCut/KineMaster)</span>
+                        <span class="font-bold text-primary-indigo">95%</span>
+                    </div>
+                    <div class="w-full bg-secondary-gray rounded-full h-2.5">
+                        <div id="cinematic-progress" class="progress-bar bg-primary-indigo h-2.5 rounded-full" style="width: 0;"></div>
+                    </div>
+                </div>
+
+                <!-- Skill 5: Canva -->
+                <div class="mb-5">
+                    <div class="flex justify-between items-center mb-1">
+                        <span class="font-medium">Canva Mastery (Social Graphics & Templates)</span>
+                        <span class="font-bold text-primary-indigo">90%</span>
+                    </div>
+                    <div class="w-full bg-secondary-gray rounded-full h-2.5">
+                        <div id="canva-progress" class="progress-bar bg-primary-indigo h-2.5 rounded-full" style="width: 0;"></div>
+                    </div>
+                </div>
+
+                <!-- Skill 6: Social Media Algorithms -->
+                <div class="mb-5">
+                    <div class="flex justify-between items-center mb-1">
+                        <span class="font-medium">Deep Learning Social Media Algorithms</span>
+                        <span class="font-bold text-primary-indigo">90%</span>
+                    </div>
+                    <div class="w-full bg-secondary-gray rounded-full h-2.5">
+                        <div id="algorithm-progress" class="progress-bar bg-primary-indigo h-2.5 rounded-full" style="width: 0;"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. HIGH-VALUE PORTFOLIO Section -->
+    <section id="portfolio" class="bg-gray-50 max-w-7xl mx-auto px-6 sm:px-8 py-16">
+        <h2 class="section-title text-center">High-Value Portfolio Samples (Proof of Mastery)</h2>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+            <!-- Project 1: YT Channel Case Study -->
+            <div class="bg-white p-6 rounded-xl shadow-lg border border-indigo-100">
+                <div class="flex items-center space-x-3 mb-4">
+                    <i data-lucide="youtube" class="text-red-500 h-6 w-6"></i>
+                    <h3 class="text-xl font-bold">YT Channel Case Study: Sci Yatra</h3>
+                </div>
+                <p class="text-gray-600 mb-4">
+                    **Proven Success:** Demonstrated ability to drive initial growth, achieving **5K views** and strong engagement through optimized scripts and cinematic content.
+                </p>
+                <p class="text-sm font-medium text-gray-500 mb-4">Focus: Content Strategy & Algorithm Optimization.</p>
+                <!-- LIVE LINK - YouTube Channel -->
+                <a href="https://youtube.com/@sciyatra?si=XTE389su8PlG8noq" target="_blank" class="text-primary-indigo hover:underline font-semibold flex items-center">
+                    View Channel (LIVE) <i data-lucide="external-link" class="w-4 h-4 ml-1"></i>
+                </a>
+            </div>
+
+            <!-- Project 2: Cinematic Short Video Mastery -->
+            <div class="bg-white p-6 rounded-xl shadow-lg border border-indigo-100">
+                <div class="flex items-center space-x-3 mb-4">
+                    <i data-lucide="clapperboard" class="text-green-600 h-6 w-6"></i>
+                    <h3 class="text-xl font-bold">Cinematic Short Video Sample</h3>
+                </div>
+                <p class="text-gray-600 mb-4">
+                    **Visual Excellence:** A sample showcasing complex grading, smooth transitions, and dynamic storytelling, utilizing 95% proficiency in CapCut/KineMaster.
+                </p>
+                <p class="text-sm font-medium text-gray-500 mb-4">Focus: Editing Quality & High Engagement Retention.</p>
+                <!-- LIVE LINK - Cinematic Short Video -->
+                <a href="https://www.youtube.com/shorts/SzZzct5dHDU" target="_blank" class="text-primary-indigo hover:underline font-semibold flex items-center">
+                    Watch Cinematic Sample (LIVE) <i data-lucide="external-link" class="w-4 h-4 ml-1"></i>
+                </a>
+            </div>
+
+            <!-- Project 3: High-Demand Graphic Design - Thumbnail Mastery -->
+            <div class="bg-white p-6 rounded-xl shadow-lg border border-indigo-100">
+                <div class="flex items-center space-x-3 mb-4">
+                    <i data-lucide="trello" class="text-yellow-600 h-6 w-6"></i>
+                    <h3 class="text-xl font-bold">High-Demand Thumbnail Design Set</h3>
+                </div>
+                <p class="text-gray-600 mb-4">
+                    **Conversion-Focused Design:** Samples of YouTube and social media thumbnails designed for maximum CTR (Click-Through Rate) using Canva and AI graphic tools.
+                </p>
+                <p class="text-sm font-medium text-gray-500 mb-4">Focus: Visual Psychology & Conversion Rate Optimization (CRO).</p>
+                <!-- LIVE LINK - Thumbnails -->
+                <a href="https://photos.app.goo.gl/X6G5nFfUxHFN14Rw8" target="_blank" class="text-primary-indigo hover:underline font-semibold flex items-center">
+                    View Thumbnail Design Proof <i data-lucide="external-link" class="w-4 h-4 ml-1"></i>
+                </a>
+            </div>
+
+             <!-- Project 4: AI Graphic Design Set -->
+             <div class="bg-white p-6 rounded-xl shadow-lg border border-indigo-100">
+                <div class="flex items-center space-x-3 mb-4">
+                    <i data-lucide="bot" class="text-blue-500 h-6 w-6"></i>
+                    <h3 class="text-xl font-bold">AI Branded Graphic Series</h3>
+                </div>
+                <p class="text-gray-600 mb-4">
+                    A collection of branded visuals created rapidly and efficiently using Midjourney/DALL-E, showcasing modern AI design capabilities.
+                </p>
+                <p class="text-sm font-medium text-gray-500 mb-4">Focus: AI Efficiency & Brand Visual Identity.</p>
+                <!-- LIVE LINK - AI Branded Graphics -->
+                <a href="https://photos.app.goo.gl/cmFhspNS7wm6mFhDA" target="_blank" class="text-primary-indigo hover:underline font-semibold flex items-center">
+                    View AI Art Samples (LIVE) <i data-lucide="external-link" class="w-4 h-4 ml-1"></i>
+                </a>
+            </div>
+
+            <!-- Project 5: Content Strategy Proof - UPDATED LINK -->
+            <div class="bg-white p-6 rounded-xl shadow-lg border border-indigo-100">
+                <div class="flex items-center space-x-3 mb-4">
+                    <i data-lucide="line-chart" class="text-orange-500 h-6 w-6"></i>
+                    <h3 class="text-xl font-bold">Algorithm-Driven Strategy Proof</h3>
+                </div>
+                <p class="text-gray-600 mb-4">
+                    A sample document of a **Content Pillar Strategy** or **Algorithm Analysis Report** demonstrating my deep understanding of platform mechanics and data-driven planning.
+                </p>
+                <p class="text-sm font-medium text-gray-500 mb-4">Focus: Strategic Planning & Data-Driven Results.</p>
+                <!-- LIVE LINK - Strategy Document -->
+                <a href="https://photos.app.goo.gl/QsBwmiKSEbCxeTB76" target="_blank" class="text-primary-indigo hover:underline font-semibold flex items-center">
+                    View Strategy Document (LIVE) <i data-lucide="external-link" class="w-4 h-4 ml-1"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. VISION & JOURNEY Section -->
+    <section id="vision" class="max-w-7xl mx-auto px-6 sm:px-8 py-16">
+        <h2 class="section-title text-center">My Vision & Professional Journey</h2>
+        <div class="bg-white p-8 rounded-xl shadow-2xl border-t-4 border-primary-indigo">
+            
+            <!-- Experience & Education -->
+            <div class="grid md:grid-cols-2 gap-8 mb-8">
+                <div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-2 flex items-center"><i data-lucide="award" class="text-primary-indigo mr-2"></i> Foundation & Commitment</h3>
+                    <p class="text-gray-700">
+                        I have built my foundation over **3 years of intensive self-study** in Social Media Mastery and AI Graphic Design. This dedication proves I am **self-motivated** and committed to achieving mastery in this field.
+                    </p>
+                    <p class="mt-4 font-medium text-sm text-gray-500">
+                        *Education: BSc Science Student, Kota University, Kota, Rajasthan, India.*
+                    </p>
+                </div>
+                <div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-2 flex items-center"><i data-lucide="target" class="text-primary-indigo mr-2"></i> Current Focus & Future Mastery</h3>
+                    <ul class="space-y-3 text-gray-700 list-disc list-inside">
+                        <li>**Starting Freelancing:** I am now formally launching my freelance career to convert my expertise into tangible client results.</li>
+                        <li>**New YT Channel:** Starting a new channel to share advanced AI & Social Media knowledge.</li>
+                        <li>**Deep-Learning Adobe After Effects:** Actively acquiring **Adobe After Effects** proficiency for advanced Motion Graphics and VFX to elevate cinematic output.</li>
+                        <li>**Goal:** To become a true master in Social Media and Graphic Design, specializing in **AI Virtual Assistant Automation**.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Location -->
+            <p class="mt-6 text-center text-sm text-gray-500">
+                **Location:** Karauli, Rajasthan, India
+            </p>
+        </div>
+    </section>
+
+    <!-- 5. CONTACT Section -->
+    <section id="contact" class="bg-primary-indigo py-16">
+        <div class="max-w-4xl mx-auto px-6 sm:px-8">
+            <h2 class="text-4xl font-extrabold text-white text-center mb-10">Get In Touch</h2>
+            
+            <div class="bg-white p-8 rounded-xl shadow-2xl grid md:grid-cols-2 gap-8">
+                <!-- Contact Form -->
+                <div>
+                    <h3 class="text-2xl font-bold mb-4 text-gray-900">Send Me A Message</h3>
+                    <!-- Placeholder Form (No server-side logic required for this single file HTML) -->
+                    <form onsubmit="event.preventDefault(); document.getElementById('message-status').classList.remove('hidden'); this.reset();">
+                        <input type="text" placeholder="Your Name" class="w-full p-3 mb-4 border border-gray-300 rounded-lg focus:ring-primary-indigo focus:border-primary-indigo" required>
+                        <input type="email" placeholder="Your Email" class="w-full p-3 mb-4 border border-gray-300 rounded-lg focus:ring-primary-indigo focus:border-primary-indigo" required>
+                        <input type="text" placeholder="Subject" class="w-full p-3 mb-4 border border-gray-300 rounded-lg focus:ring-primary-indigo focus:border-primary-indigo" required>
+                        <textarea rows="4" placeholder="Your Message / Project Scope" class="w-full p-3 mb-4 border border-gray-300 rounded-lg focus:ring-primary-indigo focus:border-primary-indigo" required></textarea>
+                        <button type="submit" class="w-full py-3 bg-primary-indigo text-white font-semibold rounded-lg hover:bg-indigo-700 transition duration-300">
+                            Send Message
+                        </button>
+                    </form>
+                    <p id="message-status" class="mt-4 text-center text-green-600 font-semibold hidden">Thank you for your message! I will get back to you soon.</p>
+                </div>
+
+                <!-- Contact Details -->
+                <div class="flex flex-col justify-center">
+                    <h3 class="text-2xl font-bold mb-4 text-gray-900">Contact Details</h3>
+                    <div class="space-y-4">
+                        <p class="flex items-center text-gray-700">
+                            <i data-lucide="mail" class="text-primary-indigo mr-3 w-5 h-5"></i>
+                            <span class="font-semibold">Email:</span> <a href="mailto:Gauravvalmiki86@gmail.com" class="ml-2 hover:underline">Gauravvalmiki86@gmail.com</a>
+                        </p>
+                        <p class="flex items-center text-gray-700">
+                            <i data-lucide="phone" class="text-primary-indigo mr-3 w-5 h-5"></i>
+                            <span class="font-semibold">Phone:</span> <a href="tel:+916375208050" class="ml-2 hover:underline">+91 6375208050</a>
+                        </p>
+                        <p class="flex items-center text-gray-700">
+                            <i data-lucide="map-pin" class="text-primary-indigo mr-3 w-5 h-5"></i>
+                            <span class="font-semibold">Location:</span> Karauli, Rajasthan, India
+                        </p>
+                    </div>
+
+                    <h3 class="text-2xl font-bold mt-8 mb-4 text-gray-900">Connect Online</h3>
+                    <div class="flex space-x-4">
+                        <!-- LinkedIn Link -->
+                        <a href="https://www.linkedin.com/posts/gaurav-valmiki-67397b323_youtubeshort-contentcreation-scienceexplainer-activity-7377993067821338624-8TB2?utm_source=social_share_send&utm_medium=android_app&rcm=ACoAAFHV4PcBAeZZAuTpLgc0fTPAYK6cGySgR7A&utm_campaign=copy_link" target="_blank" class="text-gray-500 hover:text-primary-indigo transition duration-300" title="LinkedIn Profile">
+                            <i data-lucide="linkedin" class="w-6 h-6"></i>
+                        </a>
+                        <!-- YouTube Link -->
+                        <a href="https://youtube.com/@sciyatra?si=XTE389su8PlG8noq" target="_blank" class="text-gray-500 hover:text-red-500 transition duration-300" title="Sci Yatra YouTube Channel">
+                            <i data-lucide="youtube" class="w-6 h-6"></i>
+                        </a>
+                        <!-- Instagram Link -->
+                        <a href="https://www.instagram.com/taskora_hub?igsh=MTY5Mnpod3Y1ZHNkZA==" target="_blank" class="text-gray-500 hover:text-pink-500 transition duration-300" title="Instagram Profile">
+                            <i data-lucide="instagram" class="w-6 h-6"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white text-center py-4">
+        <p class="text-sm">© 2025 Gaurav Valmiki. Designed and Developed by an AI Specialist.</p>
+    </footer>
+
+</body>
+</html>
+
